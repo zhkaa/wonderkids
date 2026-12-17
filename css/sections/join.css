@@ -1,0 +1,113 @@
+.join {
+  padding-bottom: 3.75rem;
+}
+
+.join__card {
+  position: relative;
+  min-height: 36.5625rem;
+  padding: 3.75rem 7rem 3.75rem calc(50% + 4.6875rem);
+  color: var(--white);
+  background: var(--purple);
+  border-radius: var(--radius);
+}
+
+.join__photo {
+  position: absolute;
+  bottom: 0;
+  left: -0.75rem;
+  width: 44.3125rem;
+  height: auto;
+  border-bottom-left-radius: var(--radius);
+}
+
+.join__dots {
+  top: 9.625rem;
+  left: 0.125rem;
+  width: 9.3125rem;
+  height: 9.1875rem;
+  color: rgb(222 200 254 / 40%);
+}
+
+/* The line goes on from the FAQ section to the edge of the page */
+.join__line {
+  top: -2.625rem;
+  left: 37.1875rem;
+  width: 59.0625rem;
+  max-width: none;
+  height: auto;
+  opacity: 0.4;
+}
+
+.join__title {
+  position: relative;
+  font-size: clamp(2.25rem, 3.9vw, 3.5rem);
+}
+
+.join__brand {
+  position: relative;
+  display: block;
+  padding-left: 1.86em;
+}
+
+.join__logo {
+  position: absolute;
+  top: -0.02em;
+  left: 0;
+  width: 1.63em;
+  height: 1.59em;
+  color: var(--white);
+  opacity: 0.3;
+}
+
+.join .form {
+  position: relative;
+  margin-top: 2.5rem;
+}
+
+@media (max-width: 1240px) {
+  .join__card {
+    padding: 3.5rem 3rem 3.5rem 54%;
+  }
+
+  .join__photo {
+    left: 0;
+    width: 52%;
+  }
+
+  .join__line {
+    display: none;
+  }
+}
+
+@media (max-width: 860px) {
+  .join {
+    padding-bottom: 1.25rem;
+  }
+
+  .join__card {
+    padding: 3rem 2rem 0;
+  }
+
+  .join .form {
+    max-width: none;
+  }
+
+  .join__photo {
+    position: relative;
+    left: auto;
+    width: min(100%, 35rem);
+    margin: 2rem auto 0;
+    border-radius: 0;
+  }
+
+  .join__dots {
+    top: auto;
+    bottom: 7.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .join__card {
+    padding-inline: 1.25rem;
+  }
+}

@@ -1,0 +1,64 @@
+.teachers {
+  position: relative;
+  padding-block: clamp(4rem, 8.4vw, 7.5rem);
+  margin-top: 0;
+  overflow: hidden;
+  color: var(--white);
+  background: var(--purple);
+}
+
+.teachers__inner {
+  position: relative;
+  max-width: calc(76rem + 2 * var(--gutter));
+}
+
+.teachers__title {
+  position: relative;
+  z-index: 1;
+  max-width: 62.125rem;
+  margin-inline: auto;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.teachers__flower {
+  top: 0;
+  left: calc(var(--gutter) + 0.1875rem);
+  width: 7.125rem;
+  height: 7.125rem;
+  color: var(--yellow);
+  animation: spin 40s linear infinite;
+}
+
+.teachers__scribble {
+  top: 11.875rem;
+  right: calc(var(--gutter) - 1.375rem);
+  width: 8.5625rem;
+  height: 8.0625rem;
+  color: var(--lilac);
+}
+
+.teachers__rings {
+  top: 2.3125rem;
+  left: 22.375rem;
+  width: 3.8438rem;
+  height: 3.8438rem;
+  color: var(--orange);
+}
+
+.teachers__dots {
+  top: -0.625rem;
+  left: 48.875rem;
+  width: 4.125rem;
+  height: 4.125rem;
+  color: var(--lilac);
+}
+
+@media (max-width: 1240px) {
+  .teachers__flower,
+  .teachers__scribble,
+  .teachers__rings,
+  .teachers__dots {
+    display: none;
+  }
+}

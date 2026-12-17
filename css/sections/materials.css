@@ -1,0 +1,147 @@
+.materials {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(36rem, 45%);
+  align-items: center;
+  padding-bottom: 2.375rem;
+}
+
+.materials__content {
+  position: relative;
+  z-index: 1;
+  margin: 0 -2rem 1.375rem 0;
+}
+
+.materials__title {
+  color: #1e1e1e;
+}
+
+.materials__title .accent {
+  position: relative;
+  z-index: 0;
+}
+
+/* Ellipse drawn around the word */
+.materials__circle {
+  position: absolute;
+  top: 50%;
+  left: -0.69em;
+  z-index: -1;
+  width: 5.125em;
+  max-width: none;
+  height: auto;
+  transform: translateY(-46%) rotate(-3.5deg);
+}
+
+.materials__text {
+  max-width: 42.25rem;
+  margin: 2rem 0 2.5rem;
+  color: var(--gray);
+}
+
+/* 576 x 602 in the design, everything inside is placed in percent */
+.collage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 576 / 602;
+  transform: translateX(1.875rem);
+}
+
+.collage__item {
+  position: absolute;
+  top: calc(var(--y) / 602 * 100%);
+  left: calc(var(--x) / 576 * 100%);
+  width: calc(var(--w) / 576 * 100%);
+  height: auto;
+}
+
+.collage__pill {
+  height: calc(147 / 602 * 100%);
+  border-radius: 6.25rem;
+}
+
+.collage__pill--lilac {
+  --x: 224;
+  --y: 59;
+  --w: 327;
+
+  background: var(--lilac);
+}
+
+.collage__pill--purple {
+  --x: 92;
+  --y: 229;
+  --w: 459;
+
+  background: var(--purple);
+}
+
+.collage__pill--yellow {
+  --x: 19;
+  --y: 398;
+  --w: 532;
+
+  background: var(--yellow);
+}
+
+.collage__kid--1 {
+  --x: 258;
+  --y: 0;
+  --w: 135;
+}
+
+.collage__kid--2 {
+  --x: 257;
+  --y: 186.6;
+  --w: 284;
+}
+
+.collage__kid--3 {
+  --x: 68;
+  --y: 329;
+  --w: 323;
+}
+
+.collage__flower {
+  --x: 402;
+  --y: 0;
+  --w: 127;
+
+  aspect-ratio: 1;
+  color: var(--yellow);
+  animation: spin 40s linear infinite;
+}
+
+.collage__scribble {
+  --x: 59;
+  --y: 238;
+  --w: 230;
+
+  aspect-ratio: 96 / 41;
+  color: var(--lilac);
+}
+
+.collage__rings {
+  --x: 388;
+  --y: 472;
+  --w: 130;
+
+  aspect-ratio: 1;
+  color: var(--purple);
+}
+
+@media (max-width: 1020px) {
+  .materials {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3rem;
+  }
+
+  .materials__content {
+    margin: 0;
+  }
+
+  .collage {
+    max-width: 36rem;
+    margin-inline: auto;
+    transform: none;
+  }
+}

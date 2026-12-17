@@ -1,0 +1,34 @@
+main {
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-main);
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.8;
+  color: var(--black);
+  background: var(--white);
+}
+
+.title {
+  font-size: clamp(2.25rem, 4.45vw, 4rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+/* Handwritten word inside a title */
+.accent {
+  font-family: var(--font-accent);
+  font-size: 1.125em;
+  font-weight: 400;
+  color: var(--purple);
+}
+
+.accent--same {
+  font-size: 1em;
+}
+
+.accent--orange {
+  color: var(--orange);
+}

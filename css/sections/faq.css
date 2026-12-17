@@ -1,0 +1,74 @@
+.faq {
+  position: relative;
+}
+
+.faq__inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 32.375rem) minmax(0, 43.9375rem);
+  gap: 3rem;
+  justify-content: space-between;
+  min-height: 23rem;
+}
+
+.faq__title {
+  position: relative;
+  z-index: 1;
+}
+
+/* Tied to the bottom, so it always meets the line of the next section */
+.faq__line {
+  bottom: -5.0625rem;
+  left: calc(50% - 46.8125rem);
+  width: 48.1875rem;
+  max-width: none;
+  height: auto;
+}
+
+.faq__flower {
+  top: 13.1875rem;
+  left: calc(50% - 41rem);
+  width: 9.4375rem;
+  height: 9.4375rem;
+  color: var(--yellow);
+}
+
+.faq__scribble {
+  top: 14.75rem;
+  left: calc(50% - 25.4375rem);
+  width: 13.75rem;
+  height: 6.25rem;
+  color: var(--purple-soft);
+  transform: rotate(-4deg);
+}
+
+@media (max-width: 1240px) {
+  .faq__line {
+    display: none;
+  }
+
+  .faq__inner {
+    grid-template-columns: minmax(0, 23.75rem) minmax(0, 43.9375rem);
+  }
+
+  .faq__flower {
+    left: calc(var(--gutter) - 1rem);
+  }
+
+  .faq__scribble {
+    left: calc(var(--gutter) + 10rem);
+  }
+}
+
+@media (max-width: 1020px) {
+  .faq__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    min-height: 0;
+  }
+
+  .faq__flower,
+  .faq__scribble {
+    display: none;
+  }
+}

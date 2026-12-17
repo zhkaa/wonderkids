@@ -1,0 +1,159 @@
+.hero {
+  position: relative;
+  max-width: 90.0625rem;
+  padding: calc(60 * var(--u)) 1.25rem var(--section-gap);
+  margin-inline: auto;
+  text-align: center;
+}
+
+.hero__title {
+  font-size: clamp(2.75rem, 112 * var(--u), 7rem);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.hero__title .accent {
+  position: relative;
+  z-index: 0;
+  font-size: 1em;
+  line-height: 0;
+}
+
+.hero__underline {
+  position: absolute;
+  z-index: -1;
+  max-width: none;
+  height: auto;
+  pointer-events: none;
+}
+
+.hero__underline--learn {
+  bottom: -0.12em;
+  left: -0.34em;
+  width: 2.357em;
+}
+
+.hero__underline--play {
+  bottom: -0.12em;
+  left: 0.52em;
+  width: 1.982em;
+}
+
+.hero__text {
+  max-width: 31.9375rem;
+  margin: clamp(1.5rem, 3.33vw, 3rem) auto;
+  color: var(--gray);
+}
+
+.hero__button {
+  position: relative;
+}
+
+/* Decorations keep the places they have in the design */
+.hero__item {
+  position: absolute;
+  top: calc((var(--y) - 136) * var(--u));
+  left: calc(50% + (var(--x) - 720.5) * var(--u));
+  width: calc(var(--w) * var(--u));
+  height: auto;
+  pointer-events: none;
+}
+
+.hero__item--camera {
+  --x: 127.8;
+  --y: 207.6;
+  --w: 128;
+}
+
+.hero__item--arrow {
+  --x: 144;
+  --y: 375;
+  --w: 135;
+}
+
+.hero__item--rings {
+  --x: 226;
+  --y: 607;
+  --w: 90;
+
+  height: calc(90 * var(--u));
+  color: var(--lilac);
+}
+
+.hero__item--sticker {
+  --x: 1242.5;
+  --y: 254.5;
+  --w: 131;
+
+  animation: spin 24s linear infinite;
+}
+
+.hero__item--dot {
+  --x: 1257;
+  --y: 451;
+  --w: 29;
+
+  height: calc(29 * var(--u));
+  background: var(--lilac);
+  border-radius: 50%;
+}
+
+.hero__item--thumb {
+  --x: 1076;
+  --y: 549.2;
+  --w: 174.4;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@media (max-width: 1040px) {
+  .hero {
+    padding-top: 2rem;
+  }
+
+  .hero__title {
+    font-size: clamp(1.875rem, 10.2vw, 5rem);
+  }
+
+  .hero__decor {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    justify-content: center;
+    margin-top: 3rem;
+  }
+
+  .hero__item {
+    position: static;
+    width: auto;
+    height: 8.125rem;
+  }
+
+  .hero__item--sticker {
+    height: 6rem;
+  }
+
+  .hero__item--arrow,
+  .hero__item--rings,
+  .hero__item--dot {
+    display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero__decor {
+    gap: 0.75rem;
+  }
+
+  .hero__item {
+    height: 6.75rem;
+  }
+
+  .hero__item--sticker {
+    height: 5rem;
+  }
+}
